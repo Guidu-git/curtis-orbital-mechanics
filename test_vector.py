@@ -47,4 +47,3 @@ class TestVettore():
     
 if __name__ == "__main__":
     pytest.main()
-#pytest ClasseVettore_Test.py -v
